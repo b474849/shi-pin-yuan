@@ -4,21 +4,13 @@
       "key": "drpy_missav",
       "name": "MissAV🍑(18+)",
       "type": 3,
-      "api": "https://ghproxy.net/https://raw.githubusercontent.com/hjdhnx/dr_py/main/libs/drpy.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/hjdhnx/dr_py/main/js/missav.js",
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JS/lib/drpy.min.js",
+      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JS/js/Missav.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "nsfw": true,
-      "gfw": true,
-      "categories": [
-        "无码",
-        "有码",
-        "中文字幕",
-        "FC2",
-        "欧美",
-        "动漫"
-      ]
+      "gfw": true
     }
   ]
 }
