@@ -10,7 +10,15 @@
       "quickSearch": 1,
       "filterable": 1,
       "nsfw": true,
-      "gfw": true
+      "gfw": true,
+      "categories": [
+        "无码",
+        "有码",
+        "中文字幕",
+        "FC2",
+        "欧美",
+        "动漫"
+      ]
     }
   ]
 }
