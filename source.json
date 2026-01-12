@@ -1,17 +1,24 @@
-[
-  {
-    "id": "3ae5e92f-3ca1-4b91-9754-5c628dcfe667",
-    "name": "百度资源示例源",
-    "type": 0,
-    "logo": "",
-    "desc": "一个简单的影视资源源",
-    "nsfw": false,
-    "status": true,
-    "api": "https://cj.apibdzy.com/inc/api.php",
-    "extra": {
-      "jiexiUrl": "",
-      "gfw": false,
-      "searchLimit": 20
+{
+  "sites": [
+    {
+      "key": "drpy_missav",
+      "name": "MissAV🍑(18+)",
+      "type": 3,
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/hjdhnx/dr_py/main/libs/drpy.min.js",
+      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/hjdhnx/dr_py/main/js/missav.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "nsfw": true,
+      "gfw": true,
+      "categories": [
+        "无码",
+        "有码",
+        "中文字幕",
+        "FC2",
+        "欧美",
+        "动漫"
+      ]
     }
-  }
-]
+  ]
+}
